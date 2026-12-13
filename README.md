@@ -4,7 +4,7 @@
 
 **Lima, Perú** · Ingeniería de Software en la Universidad Tecnológica del Perú · **Décimo superior**
 
-Terminé el sexto ciclo y busco **prácticas preprofesionales o un puesto junior**. Me gusta trabajar en el backend, sobre todo en problemas como evitar que un pedido se registre dos veces.
+Me gusta desarrollar aplicaciones web de principio a fin, desde el diseño de la base de datos hasta la interfaz que usan las personas. Tengo especial interés en el **backend** y busco **prácticas preprofesionales o un puesto junior**.
 
 ## Tecnologías
 
