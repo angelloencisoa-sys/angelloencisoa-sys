@@ -1,33 +1,35 @@
-# Angello Gabriel Enciso Abril
+<img src="./assets/angello.svg" width="100%" alt="Angello Gabriel Enciso Abril · Desarrollo full stack con Java, Spring Boot, React y TypeScript">
 
-**Desarrollo full stack · Java, Spring Boot y React**  
-Lima, Perú · Estudiante de Ingeniería de Software en la Universidad Tecnológica del Perú
+**Lima, Perú** · Ingeniería de Software en la Universidad Tecnológica del Perú · **Décimo superior**
 
-Terminé el sexto ciclo y pertenezco al décimo superior. Busco prácticas preprofesionales o un puesto junior. Me interesa especialmente el backend y cómo mantener los datos correctos cuando una operación falla o se repite.
+Terminé el sexto ciclo y busco **prácticas preprofesionales o un puesto junior**. Me gusta trabajar en el backend, sobre todo en problemas como evitar que un pedido se registre dos veces.
+
+## Tecnologías
+
+<img src="./assets/tecnologias.svg" width="100%" alt="Java, Spring Boot, Node.js, Python, JavaScript, TypeScript, React, Angular, PostgreSQL, MySQL, JUnit, Postman, Git, Docker, HTML y CSS">
 
 ## Proyectos académicos en equipo
 
 ### [Energy Gym](https://github.com/Yahir0071/Marcos-Gym-System) · Gestión de gimnasios
 
-Añadí al panel administrativo gráficos para comparar ingresos y pagos por periodo, filtros de fechas y exportación a Excel. Escribí pruebas con JUnit para verificar las métricas del panel.
+`Java` `Spring Boot` `PostgreSQL` `JUnit`
 
-[Ver mis cambios en el panel y sus pruebas](https://github.com/Yahir0071/Marcos-Gym-System/commit/2ff7245403763c2d782a1cdf2a763dc1de44e877)
+Añadí gráficos para comparar ingresos y pagos por periodo, filtros de fechas y exportación a Excel. Escribí pruebas para verificar los cálculos del panel.
+
+[Ver mis cambios en el panel y las pruebas →](https://github.com/Yahir0071/Marcos-Gym-System/commit/2ff7245403763c2d782a1cdf2a763dc1de44e877)
 
 ### Tienda en línea · Pedidos e inventario
 
-Trabajé en la gestión de sesiones y el flujo de pedidos. En una versión de prueba, agrupé el pedido y su comprobante en una sola transacción para evitar que un archivo inválido dejara productos reservados. También probé qué ocurría al enviar dos veces la misma solicitud.
+`Java` `Spring Boot` `JavaScript`
 
-[Backend](https://github.com/angelloencisoa-sys/integrador-backend) · [Frontend](https://github.com/angelloencisoa-sys/integrador-frontend)
+En una versión de prueba, agrupé el pedido y su comprobante en una transacción para evitar reservas de stock con archivos inválidos. Verifiqué que repetir la solicitud no duplicara el pedido.
+
+[Backend →](https://github.com/angelloencisoa-sys/integrador-backend) &nbsp; · &nbsp; [Frontend →](https://github.com/angelloencisoa-sys/integrador-frontend)
 
 ### [FoodCampus](https://github.com/Yahir0071/SistemaUniversitario-) · Cafetería universitaria
 
-En React desarrollé el formulario de pedidos para estudiantes. En Angular añadí opciones para que el personal pudiera filtrar los pedidos por estado y actualizarlos desde el panel administrativo.
+`React` `Angular` `TypeScript`
 
-[Ver mis cambios en React y Angular](https://github.com/Yahir0071/SistemaUniversitario-/commit/add1077511746823beda3a4c528ffc0e1deeceea)
+Creé el formulario de pedidos para estudiantes en React. En el panel de Angular, añadí filtros por estado y controles para que el personal pudiera actualizar cada pedido.
 
-## Tecnologías que utilizo
-
-- **Backend** · Java, Spring Boot y APIs REST
-- **Frontend** · JavaScript, TypeScript, React y Angular
-- **Datos y pruebas** · PostgreSQL, SQL Server, JUnit y Mockito
-- **Herramientas** · Git, Maven, Docker y Postman
+[Ver mis cambios en React y Angular →](https://github.com/Yahir0071/SistemaUniversitario-/commit/add1077511746823beda3a4c528ffc0e1deeceea)

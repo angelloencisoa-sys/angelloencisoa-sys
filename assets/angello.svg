@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="238" viewBox="0 0 1080 238">
+<title>Angello Gabriel Enciso Abril · Desarrollo full stack</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#09182d"/><stop offset="1" stop-color="#103343"/></linearGradient>
+<linearGradient id="face" x2="1" y2="1"><stop stop-color="#73ffe3"/><stop offset="1" stop-color="#21a9bd"/></linearGradient>
+<pattern id="grid" width="56" height="28" patternUnits="userSpaceOnUse"><path d="M0 0L56 28M0 28L56 0" stroke="#69dccc" opacity=".15" fill="none"/></pattern>
+<linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+<mask id="m"><rect width="460" height="238" x="620" fill="url(#fade)"/></mask>
+<clipPath id="round"><rect width="1080" height="238" rx="21"/></clipPath>
+</defs>
+<g clip-path="url(#round)">
+<rect width="1080" height="238" fill="url(#bg)"/>
+<rect width="1080" height="238" fill="url(#grid)" mask="url(#m)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path d="M48 51h37" stroke="#67ebd2" stroke-width="4"/>
+<text x="100" y="58" fill="#6ae7d4" font-weight="bold" font-size="19" letter-spacing="3">DESARROLLO FULL STACK</text>
+<text x="45" y="133" fill="#f6fbff" font-weight="bold" font-size="51" letter-spacing="-1.5">Angello Gabriel Enciso Abril</text>
+<text x="48" y="188" fill="#bdd5e9" font-size="28">Java   ·   Spring Boot   ·   React   ·   TypeScript</text>
+</g>
+<g transform="translate(898 79)" stroke-linejoin="round">
+<g transform="translate(0 76)" stroke="#4284cf" stroke-width="2"><path d="M-103 0v11L0 64l103-53V0" fill="#0a2439"/><path d="M-103 0L0 -53 103 0 0 53Z" fill="#173963"/><path d="M0 53v11M73 22l11-5" stroke-width="3"/></g><g transform="translate(0 38)" stroke="#36bfc5" stroke-width="2"><path d="M-103 0v11L0 64l103-53V0" fill="#0a2439"/><path d="M-103 0L0 -53 103 0 0 53Z" fill="#10525c"/><path d="M0 53v11M73 22l11-5" stroke-width="3"/></g><g transform="translate(0 0)" stroke="#9affe6" stroke-width="2"><path d="M-103 0v11L0 64l103-53V0" fill="#0a2439"/><path d="M-103 0L0 -53 103 0 0 53Z" fill="url(#face)"/><path d="M0 53v11M73 22l11-5" stroke-width="3"/></g>
+<path d="M-23 -12L-49 0 -23 12M23 -12L49 0 23 12M11 -19L-11 19" stroke="#0b3548" stroke-width="7" stroke-linecap="round" fill="none"/>
+</g></g></svg>
