@@ -1,4 +1,6 @@
-<img src="./assets/angello.svg" width="100%" alt="Angello Gabriel Enciso Abril · Desarrollo full stack con Java, Spring Boot, React y TypeScript">
+# Angello Gabriel Enciso Abril
+
+**Desarrollador full stack** · `Java` `Spring Boot` `React` `TypeScript`
 
 **Lima, Perú** · Ingeniería de Software en la Universidad Tecnológica del Perú · **Décimo superior**
 
@@ -6,7 +8,10 @@ Terminé el sexto ciclo y busco **prácticas preprofesionales o un puesto junior
 
 ## Tecnologías
 
-<img src="./assets/tecnologias.svg" width="100%" alt="Java, Spring Boot, Node.js, Python, JavaScript, TypeScript, React, Angular, PostgreSQL, MySQL, JUnit, Postman, Git, Docker, HTML y CSS">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack.svg" width="100%" alt="Java, Spring Boot, Node.js, Python, JavaScript, TypeScript, React, Angular, PostgreSQL, MySQL, JUnit, Postman, Git, Docker, HTML y CSS">
+</picture>
 
 ## Proyectos académicos en equipo
 
